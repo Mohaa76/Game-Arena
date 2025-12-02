@@ -1,0 +1,1018 @@
+body {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+nav {
+  background-color: #0B0E13;
+  color: white !important;
+}
+
+.gamearena {
+  color: #CBFE1C;
+  font-size: 20px;
+  font-weight: 700;
+  margin-right: 20px;
+
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #CBFE1C !important;
+}
+
+.nav-btn {
+  padding: 8px 22px;
+  border-radius: 10px;
+  background-color: #CBFE1C;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-weight: 700;
+
+}
+.navbar .nav-link.active {
+  color: #CBFE1C;     
+  font-weight: 700;
+}
+
+/* ___________________________________________Section1___________________________________________ */
+.sec1 {
+  padding: 150px 200px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("img/hero-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.cont1 {
+  margin: auto;
+  max-width: 1400px;
+  width: 100%;
+}
+
+.cont1left {
+  width: 40%;
+
+}
+
+.cont1left h1 {
+  font-family: "Days One", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 75px;
+  text-align: left;
+  color: white;
+}
+
+.cont1left span {
+  color: #CBFE1C;
+}
+
+.cont1left p {
+  font-size: 16px;
+  line-height: 26px;
+  text-align: left;
+  color: white;
+}
+
+.sec1-btn1 {
+  font-size: 16px;
+  font-weight: 700;
+  padding: 15px 35px;
+  background-color: #CBFE1C;
+  color: black !important;
+  border-radius: 10px;
+}
+
+.sec1-btn2 {
+  font-size: 16px;
+  font-weight: 900;
+  padding: 15px 35px;
+  border: 3px solid #CBFE1C;
+  color: #CBFE1C !important;
+  border-radius: 10px;
+  background-color: transparent;
+  transition: 0.2s;
+}
+
+.cont1right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cont1right-inner {
+  width: 600px;
+  height: 380px;
+
+}
+
+.cont1right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border: 3px solid #CBFE1C;
+  border-radius: 15px;
+
+}
+
+.cont1right-btm {
+  height: 94.184px;
+  width: 168.767px;
+  padding: 24px;
+  background-color: #0B0E13;
+  border: 1px solid rgb(161, 161, 161);
+  border-radius: 15px;
+  color: white;
+}
+
+.cont1right-btm span:nth-of-type(1) {
+  font-size: 12px;
+  color: #99a1af;
+}
+
+.cont1right-btm span:nth-of-type(2) {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+
+
+
+/* ___________________________________________Section2___________________________________________ */
+.sec2 {
+  background-color: #0B0E13;
+  padding-top: 50px;
+}
+
+.sec2-1 {
+  width: 80%;
+  margin: auto;
+  background-color: #0B0E13;
+  margin-bottom: 80px;
+}
+
+.sec2-1-top p {
+  font-size: 16px;
+  font-weight: 700;
+  color: #CBFE1C;
+  position: relative;
+}
+
+.sec2-1-top p::before {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(11, 14, 19, 1) 0%, rgba(203, 254, 28, 1) 100%);
+  position: absolute;
+  top: 10px;
+  left: -70px
+}
+
+.sec2-1-top p::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(-90deg, rgba(11, 14, 19, 1) 0%, rgba(203, 254, 28, 1) 100%);
+  position: absolute;
+  top: 10px;
+  right: -70px
+}
+
+.sec2-1 h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+
+}
+
+.sec2-1-btm {
+  width: fit-content;
+  margin: auto;
+}
+
+.col-4 img {
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+.card-hover{
+  transition: 0.3s;
+}
+.card-hover:hover img {
+  transform: scale(1.06);
+}
+
+.card-hover {
+  position: relative;
+  width: 350px;
+  height: 220px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card-hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 255, 100, 0.00);
+  transition: background 0.5s ease;
+}
+
+.card-hover:hover::after {
+  background: linear-gradient(0deg,
+      rgba(201, 251, 46, 0.78) 0%,
+      rgba(253, 187, 45, 0) 64%);
+}
+
+.top-labels {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: 0.4s ease;
+}
+.card-hover:hover{
+  border: 2px solid #CBFE1C;
+}
+
+.top-labels span {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  color: white;
+}
+
+
+.bottom-text {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.4s ease;
+  font-size: 18px;
+  font-weight: 700;
+  color: black;
+  z-index: 3;
+}
+
+
+.card-hover:hover .top-labels,
+.card-hover:hover .bottom-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.carousel-control-next,
+.carousel-control-prev {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid rgb(199, 199, 199);
+  color: #d1d1d1;
+}
+
+.sec2-2 {
+  margin-top: 50px;
+  width: 80%;
+  margin: auto;
+  background-color: #0B0E13
+}
+.sec2-2-box{
+  transition: 0.2s;
+}
+.sec2-2-box:hover{
+  border: 3px solid #CBFE1C;
+}
+.sec2-2 h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+}
+
+.p-sec2-2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+}
+
+.p-sec2-2 span {
+  color: #CBFE1C;
+}
+
+.box {
+  height: 350px !important;
+}
+
+.sec2-2-styleDiv {
+  margin: 100px auto;
+}
+
+.div-icon {
+  width: fit-content;
+  padding: 20px 20px;
+  background-color: #1E2939;
+  border-radius: 10px;
+  font-size: 20px;
+  transition: 0.2s;
+}
+
+.sec2-2-styleDiv p {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 10px;
+  margin-top: 25px;
+}
+
+.triangle-top {
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 20px solid #CBFE1C;
+  margin: auto;
+  transform: rotate(-135deg);
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  transition: 0.4s;
+}
+
+.triangle-btm {
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 20px solid #CBFE1C;
+  margin: auto;
+  transform: rotate(45deg);
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  transition: 0.4s;
+
+}
+
+.sec2-divStyle-tri:hover .triangle-top {
+  top: 10px;
+  left: 20px;
+}
+
+.sec2-divStyle-tri:hover .triangle-btm {
+  bottom: 10px;
+  right: 20px;
+
+}
+
+.sec2-divStyle-tri:hover .div-icon {
+  width: fit-content;
+  padding: 20px 20px;
+  background-color: #CBFE1C;
+}
+
+.controller-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.sec2-3 {
+  background-color: #0B0E13;
+  height: 500px;
+  background: radial-gradient(ellipse,
+      rgba(203, 255, 28, 0.7) 5%,
+      rgba(203, 255, 28, 0.1) 40%,
+      transparent 55%);
+  padding-top: 20px;
+}
+
+.sec2-3-line-top {
+  width: 800px;
+  height: 4px;
+  background: radial-gradient(circle, rgba(203, 254, 28, 1) 50%, rgba(11, 14, 19, 1) 100%);
+  box-shadow: 0 0 10px #cbfe1c4d, 0 0 20px #cbfe1c4d;
+  margin: auto;
+  margin-bottom: 100px;
+}
+
+.logos-section {
+  overflow: hidden;
+  position: relative;
+}
+
+.logos-row {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+}
+
+.logos-track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+}
+
+.logos-track img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.left .logos-track {
+  animation: scroll-left 25s linear infinite;
+}
+
+.right .logos-track {
+  animation: scroll-right 25s linear infinite;
+}
+
+
+.sec2-4 h2,
+.sec3 h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+}
+
+.p-sec2-4 {
+  font-size: 20px;
+  line-height: 28px;
+  color: #99a1af;
+}
+
+.card1 {
+  background: url("img/avatar-1.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card2 {
+  background: url("img/avatar-2.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card3 {
+  background: url("img/avatar-3.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card4 {
+  background: url("img/avatar-4.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card5 {
+  background: url("img/avatar-5.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card6 {
+  background: url("img/avatar-6.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card7 {
+  background: url("img/avatar-7.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.card8 {
+  background: url("img/avatar-8.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.sec2-4-cards {
+  filter: grayscale(100%);
+  transition: 0.2s;
+}
+
+.sec2-4-cards:hover {
+  filter: grayscale(0%);
+}
+
+.card-info h3 {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.card-info div:first-child p:nth-child(2) {
+  font-size: 14px;
+  line-height: 0px;
+  color: #CBFE1C;
+}
+
+.card-info div:first-child p:nth-child(3) {
+  font-size: 12px;
+  line-height: 5px;
+  color: #99a1af;
+}
+
+.card-info div:last-child p:first-child {
+  font-size: 18px;
+  font-weight: 700;
+  color: #CBFE1C;
+  transform: rotate(90deg);
+  position: absolute;
+  top: 30;
+  right: -30px;
+
+}
+
+/* ___________________________________________Section3___________________________________________ */
+.sec3 {
+  background-color: #0E141F;
+  padding: 30px;
+}
+
+.sec3-cont-inner {
+  margin: auto;
+  width: 1300px;
+  height: fit-content;
+}
+
+.cont-right {
+  width: 50%;
+  padding: 20px;
+}
+
+.cont-right1 {
+  border-radius: 20px;
+  background-color: #1E2939;
+  padding: 45px 30px;
+}
+
+.sec-3-card-p p:first-child {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0%;
+  color: white;
+}
+
+.sec-3-card-p p:last-child {
+  font-size: 16px;
+  line-height: 20px;
+  color: #99a1af;
+  margin: 0%;
+
+}
+
+.cont-right2 {
+  background: linear-gradient(90deg, rgba(202, 254, 28, 1) 0%, rgba(7, 224, 115, 1) 100%);
+  border-radius: 20px;
+  padding: 30px 30px;
+
+}
+
+.cont-right2 h3 {
+  font-family: "Days One", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: black;
+
+}
+
+.cont-right2 p {
+  font-size: 16px;
+  color: black
+}
+
+.cont-left {
+  width: 50%;
+  padding: 20px;
+}
+
+.cont-left-inner {
+  background-color: #1E2939;
+  height: 100%;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+form h3 {
+  font-family: "Days One", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+form label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #d1d5dc;
+}
+
+
+input {
+  border: 1px solid #7F95B8;
+  padding: 15px 10px;
+  border-radius: 10px;
+  background-color: #364153;
+  font-size: 16px;
+  font-weight: 500;
+  color: #b8b6b6;
+}
+
+input::placeholder {
+  font-size: 16px;
+  font-weight: 400;
+  color: #b8b6b6 !important;
+}
+
+input:focus {
+  background-color: #364153 !important;
+  border: 2px solid #CBFE1C !important;
+  outline: none;
+}
+
+select {
+  border: 1px solid #7F95B8;
+  padding: 20px 10px;
+  border-radius: 10px;
+  background-color: #364153;
+  font-size: 16px;
+  font-weight: 500;
+  color: #b8b6b6;
+}
+
+select:focus {
+  background-color: #364153 !important;
+  border: 2px solid #CBFE1C !important;
+  outline: none;
+}
+
+option {
+  font-size: 16px;
+  font-weight: 400;
+  color: #b8b6b6;
+}
+
+textarea {
+  border: 1px solid #7F95B8;
+  padding: 15px 10px;
+  border-radius: 10px;
+  background-color: #364153;
+  font-size: 16px;
+  font-weight: 500;
+  color: #b8b6b6;
+  resize: none;
+  height: 200px;
+
+}
+
+textarea:focus {
+  background-color: #364153;
+  border: 2px solid #CBFE1C;
+  outline: none;
+}
+
+.checkbox input {
+  height: 20px;
+  width: 20px;
+}
+
+.checkbox label {
+  font-size: 14px;
+  font-weight: 700;
+  color: b8b6b6;
+}
+
+.form-btn {
+  width: 100%;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: black;
+  background-color: #CBFE1C;
+}
+
+.form-btn:hover {
+  background-color: #A8D321;
+}
+
+.cont-left-btm {
+  width: 100%;
+  height: 30px;
+  border-top: 1px solid #3b4f6e;
+  padding: 20px 100px;
+}
+
+.cont-left-btm div:first-child p:first-child {
+  font-size: 24px;
+  font-weight: 700;
+  color: #CBFE1C;
+  margin: 5px;
+}
+
+.cont-left-btm div:first-child p:last-child {
+  font-size: 14px;
+  line-height: 0;
+  color: #99a1af;
+}
+
+.cont-left-btm div:last-child p:first-child {
+  font-size: 24px;
+  font-weight: 700;
+  color: #CBFE1C;
+  margin: 5px;
+}
+
+.cont-left-btm div:last-child p:last-child {
+  font-size: 14px;
+  line-height: 0;
+  color: #99a1af;
+}
+
+/* ___________________________________Footer___________________________________ */
+footer {
+  background-color: #000000;
+  padding: 70px;
+}
+
+.cont5 {
+  height: 406.5px;
+  width: 1280px;
+  margin: auto;
+}
+
+.cont5-top {
+  height: 70%;
+  display: flex;
+  justify-content: space-between;
+
+
+}
+
+.cont5-top-inner {
+  width: 25%;
+  margin-right: 50px;
+}
+
+.footer-logo {
+  font-size: 20px;
+  font-weight: 700;
+
+}
+
+.cont5-top-inner div {
+  display: flex;
+}
+
+.cont5-top-inner h1 {
+  font-size: 30px;
+  font-weight: 900;
+  color: white;
+}
+
+.cont5-top-inner p {
+  font-size: 16px;
+  line-height: 24px;
+  color: #99a1af;
+  margin-top: 20px;
+
+}
+
+.div2footer {
+  display: flex;
+  flex-direction: column;
+}
+
+.cont5-top-inner H4 {
+  font-family: "Days One", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.cont5-top-inner a {
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: #99a1af;
+  transition: 0.2s;
+}
+
+.cont5-top-inner a:hover {
+  color: #CBFE1C;
+}
+
+.cont5-bottom {
+  border-top: 1px solid rgb(51, 51, 51);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.cont5-bottom p {
+  font-size: 16px;
+  color: #99a1af;
+
+}
+
+.cont5-bottom a {
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 16px;
+  color: #99a1af;
+  transition: 0.2s;
+}
+
+.cont5-bottom a:hover {
+  color: #CBFE1C;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+/* __________________________________________Icons______________________________________ */
+.fa-bell {
+  font-size: 18px;
+  line-height: 28px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.fa-bell:hover {
+  color: #CBFE1C;
+}
+
+.fa-message {
+  font-size: 18px;
+  line-height: 28px;
+  cursor: pointer;
+}
+
+.fa-message:hover {
+  color: #CBFE1C;
+}
+
+.fa-trophy {
+  font-size: 20px;
+  line-height: 28px;
+  color: #CBFE1C;
+}
+
+.icons-sec2 {
+  color: #CBFE1C;
+  transition: 0.2s;
+
+}
+
+.sec2-divStyle-tri:hover .fa-desktop {
+  color: #1E2939;
+}
+
+.sec2-divStyle-tri:hover .fa-mobile-screen-button {
+  color: #1E2939;
+}
+
+.sec2-divStyle-tri:hover .fa-vr-cardboard {
+  color: #1E2939;
+}
+
+.sec2-divStyle-tri:hover .fa-cubes {
+  color: #1E2939;
+}
+
+.sec2-divStyle-tri:hover .fa-playstation {
+  color: #1E2939;
+}
+
+.sec2-divStyle-tri:hover .fa-cube {
+  color: #1E2939;
+}
+
+.logos-footer {
+  font-size: 20px;
+  color: #99a1af;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.logos-footer:hover {
+  color: #CBFE1C;
+}
+
+.icon-pin {
+  background-color: #CBFE1C;
+  color: #0E141F;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+.sec3-logos {
+  background-color: #0E141F;
+  color: #CBFE1C;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 22px;
+  transition: 0.2s;
+}
+
+.sec3-logos:hover {
+  background-color: #2F3D18;
+}
+
+/* ________________________________Glossy hover for all buttons___________________________*/
+.glossy-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.glossy-hover::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 80%;
+  height: 100%;
+  background: linear-gradient(to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.3) 50%,
+      rgba(255, 255, 255, 0) 100%);
+  transition: left 0.8s;
+}
+
+
+.glossy-hover:hover::before {
+  left: 125%;
+}
+
+.glossy-hover:hover {
+  background-color: #CBFE1C;
+  color: black !important;
+}
+
+
+
+
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+
